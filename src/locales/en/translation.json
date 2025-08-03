@@ -1,0 +1,226 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish",
+    "select": "Select",
+    "start": "Start",
+    "login": "Login",
+    "register": "Sign Up",
+    "logout": "Logout",
+    "settings": "Settings",
+    "profile": "Profile",
+    "language": "Language",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "auth": {
+    "title": "SenpaiChat",
+    "subtitle": "Ready to learn languages in the anime world?",
+    "loginTab": "Login",
+    "registerTab": "Sign Up",
+    "email": "Email",
+    "password": "Password (min 6 characters)",
+    "username": "Username",
+    "loginButton": "Login",
+    "registerButton": "Sign Up",
+    "demoAccount": "Demo account:",
+    "loginError": "Login failed",
+    "registerError": "Registration failed"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "What's your native language?",
+      "subtitle": "Select your native language for personalized content"
+    },
+    "step2": {
+      "title": "Which language do you want to learn?",
+      "subtitle": "Choose the language you'll learn with anime characters"
+    },
+    "step3": {
+      "title": "What's your current level?",
+      "subtitle": "Select your level in {{language}}",
+      "levels": {
+        "A1": {
+          "name": "A1 - Beginner",
+          "desc": "I don't know anything or very little"
+        },
+        "A2": {
+          "name": "A2 - Elementary",
+          "desc": "I can make simple sentences"
+        },
+        "B1": {
+          "name": "B1 - Intermediate",
+          "desc": "I can understand daily conversations"
+        },
+        "B2": {
+          "name": "B2 - Upper Intermediate",
+          "desc": "I can speak fluently"
+        }
+      }
+    },
+    "step4": {
+      "title": "What's your learning goal?",
+      "subtitle": "Select your goal for personalized content",
+      "goals": {
+        "travel": {
+          "name": "Travel",
+          "desc": "Communicate while traveling"
+        },
+        "business": {
+          "name": "Business/Career",
+          "desc": "For professional development"
+        },
+        "education": {
+          "name": "Education",
+          "desc": "For academic studies"
+        },
+        "culture": {
+          "name": "Culture",
+          "desc": "Understand movies, shows, books"
+        },
+        "social": {
+          "name": "Social",
+          "desc": "Meet new people"
+        },
+        "hobby": {
+          "name": "Hobby",
+          "desc": "Personal interest and curiosity"
+        }
+      }
+    },
+    "step5": {
+      "title": "Daily Goal",
+      "subtitle": "How much do you want to practice each day?",
+      "goals": {
+        "casual": {
+          "name": "Casual",
+          "desc": "5 minutes per day"
+        },
+        "regular": {
+          "name": "Regular",
+          "desc": "15 minutes per day"
+        },
+        "serious": {
+          "name": "Serious",
+          "desc": "30 minutes per day"
+        },
+        "intense": {
+          "name": "Intense",
+          "desc": "1 hour per day"
+        }
+      }
+    }
+  },
+  "dashboard": {
+    "greeting": "Hello, {{name}}!",
+    "learningLanguage": "Learning {{flag}} {{language}}",
+    "level": "Level {{level}}",
+    "xp": "{{current}} XP / {{next}} XP",
+    "streak": "Day Streak",
+    "wordsLearned": "Words Learned",
+    "lessonsCompleted": "Lessons Completed",
+    "totalMessages": "Total Messages",
+    "todayQuestion": "What would you like to do today?",
+    "quickActions": {
+      "chat": {
+        "title": "Chat",
+        "desc": "Practice with characters"
+      },
+      "lessons": {
+        "title": "Study",
+        "desc": "Learn new topics"
+      },
+      "practice": {
+        "title": "Practice",
+        "desc": "Strengthen your knowledge"
+      },
+      "leaderboard": {
+        "title": "Leaderboard",
+        "desc": "Check your ranking"
+      }
+    },
+    "dailyGoal": {
+      "title": "Daily Goal: {{goal}} minutes",
+      "progress": "{{current}} / {{goal}} minutes"
+    },
+    "navigation": {
+      "home": "Home",
+      "chat": "Chat",
+      "lessons": "Lessons",
+      "profile": "Profile"
+    }
+  },
+  "characters": {
+    "selectTitle": "Choose Your Sensei!",
+    "selectSubtitle": "Who would you like to guide you on your language learning journey?",
+    "personality": "Personality:",
+    "teachingStyle": "Teaching Style:",
+    "selectButton": "Select This Character",
+    "selected": "Selected! ✓"
+  },
+  "chat": {
+    "back": "Back",
+    "inputPlaceholder": "Type your message...",
+    "send": "Send →",
+    "xpGain": "+{{xp}} XP! 🎉",
+    "dailyLimitReached": "Daily message limit reached! See you tomorrow! 🌙",
+    "status": {
+      "online": "Online",
+      "typing": "typing..."
+    }
+  },
+  "lessons": {
+    "title": "Lessons",
+    "progress": "Your Progress",
+    "progressText": "{{completed}} / {{total}} lessons completed",
+    "categories": {
+      "beginner": "🌱 Beginner Level",
+      "elementary": "🌿 Elementary Level",
+      "intermediate": "🌳 Intermediate Level"
+    },
+    "lessonCard": {
+      "duration": "{{duration}} min",
+      "xpReward": "{{xp}} XP",
+      "completed": "✅ Completed",
+      "locked": "🔒 Locked",
+      "comingSoon": "Coming soon!"
+    },
+    "tip": {
+      "title": "💡 Tip",
+      "text": "It's recommended to complete lessons in order. Each lesson builds on the previous one."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "App Language",
+    "notifications": "Notifications",
+    "sound": "Sound Effects",
+    "darkMode": "Dark Mode",
+    "about": "About",
+    "version": "Version {{version}}",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "contactUs": "Contact Us",
+    "rateApp": "Rate App"
+  },
+  "languages": {
+    "tr": "Turkish",
+    "en": "English",
+    "ja": "Japanese",
+    "es": "Spanish",
+    "fr": "French",
+    "de": "German",
+    "it": "Italian",
+    "pt": "Portuguese",
+    "ru": "Russian",
+    "zh": "Chinese",
+    "ar": "Arabic",
+    "ko": "Korean"
+  }
+}

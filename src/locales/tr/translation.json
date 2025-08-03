@@ -1,0 +1,226 @@
+{
+  "common": {
+    "welcome": "Hoş Geldiniz",
+    "continue": "Devam Et",
+    "back": "Geri",
+    "next": "İleri",
+    "finish": "Bitir",
+    "select": "Seç",
+    "start": "Başla",
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol",
+    "logout": "Çıkış Yap",
+    "settings": "Ayarlar",
+    "profile": "Profil",
+    "language": "Dil",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı"
+  },
+  "auth": {
+    "title": "SenpaiChat",
+    "subtitle": "Anime dünyasında dil öğrenmeye hazır mısın?",
+    "loginTab": "Giriş Yap",
+    "registerTab": "Kayıt Ol",
+    "email": "E-posta",
+    "password": "Şifre (en az 6 karakter)",
+    "username": "Kullanıcı Adı",
+    "loginButton": "Giriş Yap",
+    "registerButton": "Kayıt Ol",
+    "demoAccount": "Demo hesap:",
+    "loginError": "Giriş başarısız",
+    "registerError": "Kayıt başarısız"
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Ana Diliniz Nedir?",
+      "subtitle": "Size özel içerik sunabilmemiz için ana dilinizi seçin"
+    },
+    "step2": {
+      "title": "Hangi Dili Öğrenmek İstiyorsunuz?",
+      "subtitle": "Anime karakterleriyle birlikte öğreneceğiniz dili seçin"
+    },
+    "step3": {
+      "title": "Mevcut Seviyeniz Nedir?",
+      "subtitle": "{{language}} dilinde seviyenizi belirtin",
+      "levels": {
+        "A1": {
+          "name": "A1 - Başlangıç",
+          "desc": "Hiç bilmiyorum veya çok az biliyorum"
+        },
+        "A2": {
+          "name": "A2 - Temel",
+          "desc": "Basit cümleler kurabiliyorum"
+        },
+        "B1": {
+          "name": "B1 - Orta",
+          "desc": "Günlük konuşmaları anlayabiliyorum"
+        },
+        "B2": {
+          "name": "B2 - Orta Üstü",
+          "desc": "Akıcı konuşabiliyorum"
+        }
+      }
+    },
+    "step4": {
+      "title": "Öğrenme Hedefiniz Nedir?",
+      "subtitle": "Size özel içerik önerebilmemiz için hedefinizi seçin",
+      "goals": {
+        "travel": {
+          "name": "Seyahat",
+          "desc": "Tatillerde iletişim kurabilmek"
+        },
+        "business": {
+          "name": "İş/Kariyer",
+          "desc": "Profesyonel gelişim için"
+        },
+        "education": {
+          "name": "Eğitim",
+          "desc": "Akademik çalışmalar için"
+        },
+        "culture": {
+          "name": "Kültür",
+          "desc": "Film, dizi, kitap anlayabilmek"
+        },
+        "social": {
+          "name": "Sosyal",
+          "desc": "Yeni insanlarla tanışmak"
+        },
+        "hobby": {
+          "name": "Hobi",
+          "desc": "Kişisel ilgi ve merak"
+        }
+      }
+    },
+    "step5": {
+      "title": "Günlük Hedefiniz",
+      "subtitle": "Her gün ne kadar pratik yapmak istersiniz?",
+      "goals": {
+        "casual": {
+          "name": "Rahat",
+          "desc": "Günde 5 dakika"
+        },
+        "regular": {
+          "name": "Normal",
+          "desc": "Günde 15 dakika"
+        },
+        "serious": {
+          "name": "Ciddi",
+          "desc": "Günde 30 dakika"
+        },
+        "intense": {
+          "name": "Yoğun",
+          "desc": "Günde 1 saat"
+        }
+      }
+    }
+  },
+  "dashboard": {
+    "greeting": "Merhaba, {{name}}!",
+    "learningLanguage": "{{flag}} {{language}} öğreniyorsun",
+    "level": "Level {{level}}",
+    "xp": "{{current}} XP / {{next}} XP",
+    "streak": "Gün Serisi",
+    "wordsLearned": "Öğrenilen Kelime",
+    "lessonsCompleted": "Tamamlanan Ders",
+    "totalMessages": "Toplam Mesaj",
+    "todayQuestion": "Bugün Ne Yapmak İstersin?",
+    "quickActions": {
+      "chat": {
+        "title": "Sohbet Et",
+        "desc": "Karakterlerle pratik yap"
+      },
+      "lessons": {
+        "title": "Ders Çalış",
+        "desc": "Yeni konular öğren"
+      },
+      "practice": {
+        "title": "Pratik Yap",
+        "desc": "Bilgini pekiştir"
+      },
+      "leaderboard": {
+        "title": "Liderlik Tablosu",
+        "desc": "Sıralamana bak"
+      }
+    },
+    "dailyGoal": {
+      "title": "Günlük Hedefin: {{goal}} dakika",
+      "progress": "{{current}} / {{goal}} dakika"
+    },
+    "navigation": {
+      "home": "Ana Sayfa",
+      "chat": "Sohbet",
+      "lessons": "Dersler",
+      "profile": "Profil"
+    }
+  },
+  "characters": {
+    "selectTitle": "Sensei'ni Seç!",
+    "selectSubtitle": "Seni dil öğrenme yolculuğunda kimin yönlendirmesini istersin?",
+    "personality": "Kişilik:",
+    "teachingStyle": "Öğretim Stili:",
+    "selectButton": "Bu Karakteri Seç",
+    "selected": "Seçildi! ✓"
+  },
+  "chat": {
+    "back": "Geri",
+    "inputPlaceholder": "Mesajını yaz...",
+    "send": "Gönder →",
+    "xpGain": "+{{xp}} XP! 🎉",
+    "dailyLimitReached": "Günlük mesaj limitine ulaştın! Yarın görüşmek üzere! 🌙",
+    "status": {
+      "online": "Aktif",
+      "typing": "yazıyor..."
+    }
+  },
+  "lessons": {
+    "title": "Dersler",
+    "progress": "İlerlemeniz",
+    "progressText": "{{completed}} / {{total}} ders tamamlandı",
+    "categories": {
+      "beginner": "🌱 Başlangıç Seviyesi",
+      "elementary": "🌿 Temel Seviye",
+      "intermediate": "🌳 Orta Seviye"
+    },
+    "lessonCard": {
+      "duration": "{{duration}} dk",
+      "xpReward": "{{xp}} XP",
+      "completed": "✅ Tamamlandı",
+      "locked": "🔒 Kilitli",
+      "comingSoon": "Yakında eklenecek!"
+    },
+    "tip": {
+      "title": "💡 İpucu",
+      "text": "Dersleri sırayla tamamlamanız önerilir. Her ders bir öncekinin üzerine inşa edilmiştir."
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "language": "Uygulama Dili",
+    "notifications": "Bildirimler",
+    "sound": "Ses Efektleri",
+    "darkMode": "Karanlık Mod",
+    "about": "Hakkında",
+    "version": "Versiyon {{version}}",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfService": "Kullanım Koşulları",
+    "contactUs": "Bize Ulaşın",
+    "rateApp": "Uygulamayı Değerlendir"
+  },
+  "languages": {
+    "tr": "Türkçe",
+    "en": "İngilizce",
+    "ja": "Japonca",
+    "es": "İspanyolca",
+    "fr": "Fransızca",
+    "de": "Almanca",
+    "it": "İtalyanca",
+    "pt": "Portekizce",
+    "ru": "Rusça",
+    "zh": "Çince",
+    "ar": "Arapça",
+    "ko": "Korece"
+  }
+}
